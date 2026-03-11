@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20aac7ea1a2d30848a300405e6b4ff3d, type: 3}
+  m_Name: HR
+  m_EditorClassIdentifier: Assembly-CSharp::FolderNode
+  nodeName: hr
+  id: hr
+  isHidden: 0
+  isLocked: 0
+  children:
+  - {fileID: 11400000, guid: d692d4a721163c945ab83fd7dc330079, type: 2}
+  - {fileID: 11400000, guid: 9fa8268c26a71aa409a26291d3055e3e, type: 2}
+  - {fileID: 11400000, guid: 0a6d6845a68a01b478ba025e9e6afe73, type: 2}
+  - {fileID: 11400000, guid: 091939cf50e1b404d8794445d6dfbbf2, type: 2}
+  - {fileID: 11400000, guid: 03819b6511eca7a4687faa5f84ed0ade, type: 2}
+  - {fileID: 11400000, guid: 6d2ddd386e7cb6847a1d9ee3f294ce0c, type: 2}
+  parent: {fileID: 11400000, guid: 90101f5dec873924e8392752961020c8, type: 2}

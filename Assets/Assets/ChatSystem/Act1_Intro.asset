@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34280edef9e7b4444b1e6ac74ce20272, type: 3}
+  m_Name: Act1_Intro
+  m_EditorClassIdentifier: Assembly-CSharp::ChatEvent
+  eventID: Act1_Intro
+  messages:
+  - sender: Vector
+    message: "You\u2019re in.\n\nGood.\n\nConnection looks stable on our end."
+    delayAfterMessage: 5
+  - sender: Vector
+    message: "What you\u2019re seeing is a live image of a decommissioned NeoDyne
+      Systems workstation.\nIt was pulled from a recycling contractor three days
+      ago.\n\nCorporate forgot to wipe one of the drives.\n\nSloppy."
+    delayAfterMessage: 5
+  - sender: Vector
+    message: "Before you ask \u2014 yes, it\u2019s isolated.\nAir-gapped. No outbound
+      calls.\n\nYou\u2019re safe. For now."
+    delayAfterMessage: 5
+  - sender: ECHO
+    message: "Still can\u2019t believe they\u2019d throw hardware out like that."
+    delayAfterMessage: 5
+  - sender: Vector
+    message: "They didn\u2019t \u201Cthrow it out.\u201D\nThey decommissioned a regional
+      office and liquidated assets.\n\nThere\u2019s a difference."
+    delayAfterMessage: 5
+  - sender: Tara
+    message: "Same difference when you\u2019re hiding things."
+    delayAfterMessage: 5
+  - sender: Vector
+    message: "Start by mapping the directory structure.\nSee what survived the wipe.\n\nLook
+      for:\n\nCorrupted logs\n\nPersonnel archives\n\nAnything unusual \u2014 flag
+      it in chat."
+    delayAfterMessage: 5
+  - sender: ECHO
+    message: "You sure this thing isn\u2019t beaconing back home?"
+    delayAfterMessage: 5
+  - sender: Vector
+    message: "If it was, we\u2019d already be having a very different conversation."
+    delayAfterMessage: 5
+  - sender: Vector
+    message: "One more thing.\n\nDo not attempt privilege escalation yet.\n\nIf there\u2019s
+      monitoring software still buried in the OS, \nbrute forcing admin will light
+      it up.\n\nSlow. Quiet. Surgical.\n\nUnderstood?"
+    delayAfterMessage: 5
+  - sender: Tara
+    message: Let the new guy breathe, Vector.
+    delayAfterMessage: 5
+  - sender: Vector
+    message: "Breathing is optional.  Subtlety isn\u2019t."
+    delayAfterMessage: 5

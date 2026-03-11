@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15310311c85b202499cbe5c539380959, type: 3}
+  m_Name: LEGALSettlement1
+  m_EditorClassIdentifier: Assembly-CSharp::FileNode
+  nodeName: Settlement450.doc
+  id: Settlement450
+  isHidden: 0
+  isLocked: 0
+  fileType: 0
+  textContent: "From: legal@NeuroDyne-corporation.com\n\nTo: finance.exec@NeuroDyne-corporation.com\n\nSubject:
+    Settlement \u2013 Case 4421B\n\nThe claimant has agreed to the revised non-disclosure
+    terms.\n\nCompensation will be issued through the Cyprus holding structure.\n\nPlease
+    ensure media monitoring remains active for 90 days post-payment.\n\nRegards,\nLegal
+    Affairs"
+  audioClip: {fileID: 0}
+  image: {fileID: 0}

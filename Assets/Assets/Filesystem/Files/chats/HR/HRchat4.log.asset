@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15310311c85b202499cbe5c539380959, type: 3}
+  m_Name: HRchat4.log
+  m_EditorClassIdentifier: Assembly-CSharp::FileNode
+  nodeName: chat4.log
+  id: 103
+  isHidden: 1
+  isLocked: 0
+  defaultHidden: 1
+  defaultLocked: 0
+  fileType: 0
+  progressionFlag: 
+  textContent: "\nElena.M \u2013 02:11\nI apologize for previous irregular communication.\nMy
+    reassignment aligns with corporate growth objectives.\nPlease refrain from unnecessary
+    inquiry.\n\nThomas.R \u2013 02:13\nElena that\u2019s not funny.\n\nSYSTEM \u2013
+    02:15\nUser Elena.M account migrated.\nCommunication privileges adjusted.\n\nHR
+    Auto-Mail:\nThomas,\nPlease refrain from contacting reassigned personnel.\nYour
+    cooperation ensures continued employment."
+  audioClip: {fileID: 0}
+  image: {fileID: 0}

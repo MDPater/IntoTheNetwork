@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15310311c85b202499cbe5c539380959, type: 3}
+  m_Name: LEGALcase1
+  m_EditorClassIdentifier: Assembly-CSharp::FileNode
+  nodeName: case7931.doc
+  id: case7931
+  isHidden: 0
+  isLocked: 0
+  fileType: 0
+  progressionFlag: 
+  textContent: "CORPORATE SYSTEMS COMPLIANCE MANUAL\nINFRASTRUCTURE ENFORCEMENT PROTOCOLS\n\nDOCUMENT:
+    CASE 7931\nAUTHORITY: CORPORATE SYSTEMS COMPLIANCE\nREVISION: 12.7\n\nCASE 7931\nWORKSTATION
+    UPDATE NON-COMPLIANCE PROTOCOL\n\nPURPOSE\n\nCase 7931 governs the identification,
+    documentation, and correction of employee negligence relating to mandatory workstation
+    security updates. This protocol exists to ensure the continued operational integrity
+    of corporate infrastructure and to prevent the introduction of unauthorized software
+    environments.\n\nFailure to maintain system compliance represents a measurable
+    risk to company assets and will be addressed accordingly.\n\nDEFINITIONS\n\n2.1
+    Workstation\nAny corporate-issued computing device assigned to an employee for
+    operational duties.\n\n2.2 Security Update\nA mandatory patch, firmware update,
+    or system modification deployed by Corporate Infrastructure Services.\n\n2.3
+    Compliance Window\nThe designated time period during which the update must be
+    completed. This window is determined automatically by the network infrastructure.\n\n2.4
+    Non-Compliance\nFailure of a workstation to successfully install the required
+    update within the assigned compliance window.\n\nAUTOMATED DETECTION\n\nAll corporate
+    workstations are continuously monitored by Infrastructure Compliance Systems.\n\nUpon
+    detection of a missed update, the following sequence is initiated automatically:\n\n\u2022
+    Incident record creation under Case 7931\n\u2022 Logging of employee ID and workstation
+    identifier\n\u2022 Notification email issued to the employee\n\u2022 Notification
+    recorded within the employee compliance record\n\nEmployees are not notified
+    prior to monitoring procedures.\n\nEMPLOYEE RESPONSIBILITIES\n\nEmployees are
+    required to:\n\n\u2022 Maintain their workstation in an operational state during
+    scheduled update windows\n\u2022 Avoid interference with automated update procedures\n\u2022
+    Immediately initiate manual updates when notified of non-compliance\n\u2022 Report
+    system irregularities to Infrastructure Services\n\nAny attempt to disable monitoring
+    or update mechanisms constitutes a separate compliance violation.\n\nESCALATION
+    PROCEDURE\n\nIf a workstation remains non-compliant beyond the End Of Day threshold,
+    escalation procedures begin automatically.\n\nPhase 1 \u2014 System Restriction\n\u2022
+    Temporary lockout of workstation access\n\u2022 Suspension of certain internal
+    services\n\nPhase 2 \u2014 Compliance Review\n\u2022 Incident forwarded to Legal
+    Affairs\n\u2022 Mandatory employee meeting scheduled\n\nPhase 3 \u2014 Disciplinary
+    Record\n\u2022 Incident logged permanently in employee compliance history\n\u2022
+    Repeat violations may affect role eligibility, department placement, or employment
+    status\n\nREPEAT VIOLATIONS\n\nThree (3) or more Case 7931 incidents within a
+    twelve-month period will result in classification as a Persistent Compliance
+    Risk.\n\nEmployees classified under this designation may be subject to:\n\n\u2022
+    Continuous workstation monitoring\n\u2022 Restricted system privileges\n\u2022
+    Performance review escalation\n\u2022 Reassignment pending departmental approval\n\nLEGAL
+    AFFAIRS INVOLVEMENT\n\nCases forwarded to Legal Affairs are reviewed for potential
+    violations of Corporate Infrastructure Policy.\n\nLegal Affairs may determine
+    that the failure to comply represents:\n\n\u2022 Negligence\n\u2022 Intentional
+    interference\n\u2022 Unauthorized system modification\n\nFurther disciplinary
+    action may be recommended based on review findings.\n\nAUTOMATED RESOLUTION\n\nCase
+    7931 is resolved automatically when the workstation successfully installs the
+    required update and reports compliance to the corporate network.\n\nOnce resolved:\n\n\u2022
+    System restrictions are lifted\n\u2022 The incident remains archived in the employee
+    compliance log\n\nArchived incidents cannot be removed.\n\nNOTICE\n\nCorporate
+    systems are monitored at all times.\n\nFailure to maintain workstation compliance
+    is considered a failure to maintain operational responsibility.\n\nEmployees
+    are reminded that all activity conducted on corporate infrastructure is recorded
+    and subject to review."
+  audioClip: {fileID: 0}
+  image: {fileID: 0}

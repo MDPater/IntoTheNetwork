@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: TerminalRT1
+  m_Shader: {fileID: 4800000, guid: 70a4b4a4ea57fc041a27c29366d38c26, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Cubemap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissiveTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 8400000, guid: 612b7cd35ca332149b7f563115b41f87, type: 2}
+        m_Scale: {x: -1, y: 1}
+        m_Offset: {x: 1, y: 0}
+    - _ReflectionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Curvature: 0.046
+    - _CustomDepthOffset: 0
+    - _EmissionStrength: 1
+    - _FlatShading: 0
+    - _Flicker: 0.0598
+    - _FlickerStrength: 0.058
+    - _GlowBoost: 2.35
+    - _ObjectDithering: 0
+    - _ScanlineDensity: 282
+    - _ScanlineIntensity: 0.561
+    - _ScanlineStrength: 0.28
+    - _Vignette: 0.091
+    m_Colors:
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _CubemapColor: {r: 0, g: 0, b: 0, a: 0}
+    - _EmissionColor: {r: 0.43422925, g: 0.7735849, b: 0.7416039, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

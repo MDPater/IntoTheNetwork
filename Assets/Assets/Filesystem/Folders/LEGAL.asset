@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20aac7ea1a2d30848a300405e6b4ff3d, type: 3}
+  m_Name: LEGAL
+  m_EditorClassIdentifier: Assembly-CSharp::FolderNode
+  nodeName: legal
+  id: legal
+  isHidden: 0
+  isLocked: 0
+  children:
+  - {fileID: 11400000, guid: b2d941f33daa48b4bafc35b7b419b10d, type: 2}
+  - {fileID: 11400000, guid: faf97c46133e5ed4d8b551649285c719, type: 2}
+  - {fileID: 11400000, guid: e03b549d83c5ecd47ad2f7bbdc8e47d1, type: 2}
+  parent: {fileID: 11400000, guid: 90101f5dec873924e8392752961020c8, type: 2}

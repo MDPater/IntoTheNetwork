@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15310311c85b202499cbe5c539380959, type: 3}
+  m_Name: ARCupdate1
+  m_EditorClassIdentifier: Assembly-CSharp::FileNode
+  nodeName: update1.3.doc
+  id: update1.3.doc
+  isHidden: 0
+  isLocked: 0
+  fileType: 0
+  textContent: 'Subject: URGENT: Mandatory Migration to MXos 1.3
+
+    From: IT_Infrastructure@NeuroDyne-corp.com
+
+    To:
+    All_Staff_Active
+
+
+    Our logs show several terminals are still operating on
+    MXos 1.2. Please be advised that the "MXos 1.3 Out Now!!!" notification is not
+    a suggestion.
+
+
+    Version 1.3 includes critical "Behavioral Sync" protocols.
+    Failure to update by EOD will result in an automatic lockout and a mandatory
+    meeting with Legal Affairs regarding Case 7931. Remember: A synchronized network
+    is a safe network.'
+  audioClip: {fileID: 0}
+  image: {fileID: 0}

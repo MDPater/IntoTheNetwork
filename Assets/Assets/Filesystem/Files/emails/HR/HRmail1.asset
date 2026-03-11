@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15310311c85b202499cbe5c539380959, type: 3}
+  m_Name: HRmail1
+  m_EditorClassIdentifier: Assembly-CSharp::FileNode
+  nodeName: exit_interviews.doc
+  id: exit_interviews
+  isHidden: 0
+  isLocked: 0
+  fileType: 0
+  textContent: "From: hr@NeuroDyne-corporation.com\n\nSubject: Exit Interviews \u2013
+    Batch 17\n\nReminder:\n\"Resignation due to mutual separation.\u201D \nmust remain
+    standardized language.\n\nDo not include internal evaluation flags\n in termination
+    summaries.\n\nPlease ensure media monitoring\n remains active for 90 days post-payment."
+  audioClip: {fileID: 0}
+  image: {fileID: 0}
