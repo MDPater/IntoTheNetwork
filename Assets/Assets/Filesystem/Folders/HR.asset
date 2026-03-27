@@ -16,11 +16,16 @@ MonoBehaviour:
   id: hr
   isHidden: 0
   isLocked: 0
+  isDecrypted: 0
+  defaultHidden: 0
+  defaultLocked: 0
+  defaultDecrypted: 0
   children:
-  - {fileID: 11400000, guid: d692d4a721163c945ab83fd7dc330079, type: 2}
-  - {fileID: 11400000, guid: 9fa8268c26a71aa409a26291d3055e3e, type: 2}
-  - {fileID: 11400000, guid: 0a6d6845a68a01b478ba025e9e6afe73, type: 2}
-  - {fileID: 11400000, guid: 091939cf50e1b404d8794445d6dfbbf2, type: 2}
-  - {fileID: 11400000, guid: 03819b6511eca7a4687faa5f84ed0ade, type: 2}
-  - {fileID: 11400000, guid: 6d2ddd386e7cb6847a1d9ee3f294ce0c, type: 2}
+  - {fileID: 11400000, guid: 240ed8a3601a6a1459e5c9adb01660bb, type: 2}
+  - {fileID: 11400000, guid: 814ff26dbdee0404fbdb93877424aab7, type: 2}
+  - {fileID: 11400000, guid: de8864566ef18df4db7babd4754a1491, type: 2}
+  - {fileID: 11400000, guid: d425c540397e1ef43b5bbbbcecce5ecc, type: 2}
+  - {fileID: 11400000, guid: 5379051dfee45a8458b902b6af2625d7, type: 2}
+  - {fileID: 11400000, guid: f743e5513133d3b4c9b4dd2f35762bc2, type: 2}
+  - {fileID: 11400000, guid: 8268bf0848e6d764ca03a8c2b302b68d, type: 2}
   parent: {fileID: 11400000, guid: 90101f5dec873924e8392752961020c8, type: 2}

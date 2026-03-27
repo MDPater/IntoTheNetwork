@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15310311c85b202499cbe5c539380959, type: 3}
+  m_Name: FINcontract1
+  m_EditorClassIdentifier: Assembly-CSharp::FileNode
+  nodeName: food_contract.doc
+  id: food_contract
+  isHidden: 0
+  isLocked: 0
+  defaultHidden: 0
+  defaultLocked: 0
+  fileType: 0
+  progressionFlag: 
+  textContent: "\n\nVendor: Pizza Nova Nutritional Services\nVendor ID: VN-4402\n\nService
+    Provided:\n\n\u2022 Food distribution across Lower District residential zones\n\u2022
+    Rapid delivery network within city grid\n\n-------------------------------\n\nPrimary
+    Delivery Zones:\n\nL-3\nL-4\nL-5\nL-6\nL-7\n\nAverage Monthly Units Distributed:\n\u2248
+    82,000 food packages\n\n-------------------------------\n\nPizza Nova continues
+    to provide the most efficient food distribution network within the lower districts.\n\nThe
+    existing infrastructure allows rapid penetration into residential blocks with
+    minimal public oversight.\n\nContract renewal approved for five-year term.\n\nAuthorized
+    by\nNeuroDyne Finance Directorate"
+  audioClip: {fileID: 0}
+  image: {fileID: 0}

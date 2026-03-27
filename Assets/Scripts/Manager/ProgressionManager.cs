@@ -7,6 +7,7 @@ public class ProgressionManager : MonoBehaviour
     public CommandRegistry registry;
     public ChatManager chatManager;
     public FileSystemManager fileManager;
+    public ScreenFader screenFader;
 
     private HashSet<string> flags = new HashSet<string>();
 
@@ -36,23 +37,27 @@ public class ProgressionManager : MonoBehaviour
 
     private void SetupActOne()
     {
+        screenFader.StartCoroutine(screenFader.FadeFromBlack());
+
+
         // Lock all commands first
-        //registry.LockAllCommands();
+        registry.LockAllCommands();
 
-        // Unlock only basic commands
-        //registry.UnlockCommand("dir");
-        //registry.UnlockCommand("cd");
-        //registry.UnlockCommand("open");
-        //registry.UnlockCommand("help");
+        //Unlock only basic commands
+        registry.UnlockCommand("ls");
+        registry.UnlockCommand("cd");
+        registry.UnlockCommand("open");
+        registry.UnlockCommand("help");
+        registry.UnlockCommand("clear");
 
 
+
+        //reset Files
         fileManager.ResetFileSystem();
 
         // Trigger opening chat
         if (chatManager != null)
             chatManager.TriggerChat("Act1_Intro");
-
-
     }
 
     // ================================
@@ -89,10 +94,14 @@ public class ProgressionManager : MonoBehaviour
                 break;
 
 
-            case "PURGE_TRIGGERED":
-                UnlockCommand("root");
-                TriggerChat("Final_Confrontation");
-                CurrentAct = 5;
+            case "DecryptCMD":
+                UnlockCommand("decrypt");
+                TriggerChat("Act1_DecryptCMD");
+                CurrentAct = 2;
+                break;
+
+            case "END_ACT1":
+                screenFader.StartCoroutine(screenFader.FadeToBlack());
                 break;
 
             case "ENDING_GOOD":

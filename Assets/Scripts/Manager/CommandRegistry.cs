@@ -14,14 +14,7 @@ public class CommandRegistry : MonoBehaviour
 
     void Awake()
     {
-        unlockedCommands = new HashSet<string>()
-        {
-            "ls",
-            "cd",
-            "open",
-            "help",
-            "clear"
-        };
+        unlockedCommands = new HashSet<string>() { };
 
         commands = new Dictionary<string, System.Action<string[]>>
         {
@@ -31,7 +24,7 @@ public class CommandRegistry : MonoBehaviour
             { "help", Help },
             { "clear", Clear },
             { "recover",  Recover},
-            { "mount", Clear }
+            { "decrypt", Decrypt }
         };
     }
 
@@ -56,6 +49,12 @@ public class CommandRegistry : MonoBehaviour
 
         commands[commandName].Invoke(args);
     }
+
+    public void LockAllCommands()
+    {
+        unlockedCommands.Clear();
+    }
+
     public void UnlockCommand(string command)
     {
         unlockedCommands.Add(command);
@@ -73,6 +72,10 @@ public class CommandRegistry : MonoBehaviour
                 if (node.isLocked)
                 {
                     output.PrintLine("<LOCKED> " + node.nodeName);
+                }
+                else if (node.isDecrypted)
+                {
+                    output.PrintLine("<DECRYPTED> " + node.nodeName);
                 }
                 else
                 {
@@ -93,8 +96,38 @@ public class CommandRegistry : MonoBehaviour
             return;
         }
 
-        bool changed = fileSystem.ChangeDirectory(args[0]);
-        if (!changed)
+        string dir = args[0];
+
+        // Handle cd ..
+        if (dir == "..")
+        {
+            bool changed = fileSystem.ChangeDirectory("..");
+
+            if (!changed)
+                output.PrintLine("Already at root directory.");
+
+            UpdateDirectoryUI();
+            return;
+        }
+
+        // Normal directory change
+        var file = fileSystem.GetNode(dir);
+
+        if (file == null)
+        {
+            output.PrintLine("Directory not found.");
+            return;
+        }
+
+        if (file.isLocked || file.isHidden || file.isDecrypted)
+        {
+            output.PrintLine("Access Denied.");
+            return;
+        }
+
+        bool changedDir = fileSystem.ChangeDirectory(dir);
+
+        if (!changedDir)
             output.PrintLine("Directory not found.");
 
         UpdateDirectoryUI();
@@ -110,18 +143,24 @@ public class CommandRegistry : MonoBehaviour
 
         var file = fileSystem.GetFile(args[0]);
 
-        if (file == null || file.isLocked)
+        if (file == null)
         {
             output.PrintLine("File not found.");
             return;
         }
 
+        if (file.isLocked || file.isHidden || file.isDecrypted)
+        {
+            output.PrintLine("Access Denied.");
+            return;
+        }
+
+        output.PrintLine(file.textContent);
+
         if (!string.IsNullOrEmpty(file.progressionFlag))
         {
             progression.SetFlag(file.progressionFlag);
         }
-
-        output.PrintLine(file.textContent);
     }
 
     void Help(string[] args)
@@ -145,7 +184,7 @@ public class CommandRegistry : MonoBehaviour
         output.PrintLine("cd ..              Exit directory");
         output.PrintLine("open <file>        Access file");
         output.PrintLine("clear              Clear Terminal Text");
-        output.PrintLine("");
+        output.PrintLine("help               Show all commands");
         output.PrintLine("");
         output.PrintLine("Unauthorized commands will be recorded.");
         output.PrintLine("Productivity compliance expected.");
@@ -167,9 +206,43 @@ public class CommandRegistry : MonoBehaviour
             return;
         }
 
+        if (file.isHidden || file.isDecrypted)
+        {
+            output.PrintLine("Access Denied");
+            return;
+        }
+
         file.isLocked = false;
 
         output.PrintLine("Unlocked: " + file.nodeName);
+        Ls(args);
+    }
+
+    void Decrypt(string[] args)
+    {
+        if (args.Length == 0)
+        {
+            output.PrintLine("Usage: decrypt <filename>");
+            return;
+        }
+
+        var file = fileSystem.GetNode(args[0]);
+
+        if (file == null || !file.isDecrypted)
+        {
+            output.PrintLine("File not found.");
+            return;
+        }
+
+        if (file.isHidden || file.isLocked)
+        {
+            output.PrintLine("Access Denied");
+            return;
+        }
+
+        file.isDecrypted = false;
+
+        output.PrintLine("Decrypted: " + file.nodeName);
         Ls(args);
     }
 }

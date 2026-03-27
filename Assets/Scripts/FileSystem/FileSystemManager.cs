@@ -8,9 +8,6 @@ public class FileSystemManager : MonoBehaviour
 
     private FolderNode currentFolder;
 
-
-    public FolderNode CurrentFolder => currentFolder;
-
     void Awake()
     {
         BuildParentReferences(rootFolder, null);

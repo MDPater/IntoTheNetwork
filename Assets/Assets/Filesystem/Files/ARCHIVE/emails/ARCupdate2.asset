@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15310311c85b202499cbe5c539380959, type: 3}
+  m_Name: ARCupdate2
+  m_EditorClassIdentifier: Assembly-CSharp::FileNode
+  nodeName: terminalDecom
+  id: terminalDecom
+  isHidden: 0
+  isLocked: 0
+  fileType: 0
+  progressionFlag: 
+  textContent: "Subject: Terminal Decommissioning\nFrom: facilities@NeuroDyne-corporation.com\nTo:
+    Maintenance_Team\n\nAll MX CRT units currently running MXos 1.2 are scheduled
+    for physical destruction. We are seeing too much \"ghosting\" in the phosphorus\u2014users
+    are reporting seeing fragments of deleted documents even after a system wipe.\n\nIf
+    a unit displays the \"MXos 1.3 Out Now!!!\" banner but refuses the handshake,
+    do not attempt repair. Move it immediately to the incinerator."
+  audioClip: {fileID: 0}
+  image: {fileID: 0}

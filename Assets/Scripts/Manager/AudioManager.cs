@@ -6,6 +6,7 @@ public class AudioManager : MonoBehaviour
 
     [Header("Audio Sources")]
     public AudioSource ambientSource;
+    public AudioSource ambientHallway;
     public AudioSource sfxSource;
     public AudioSource uiSource;
     public AudioSource keyBoard;
@@ -15,6 +16,7 @@ public class AudioManager : MonoBehaviour
 
     [Header("Ambient Clips")]
     public AudioClip computerHum;
+    public AudioClip hallway;
 
     [Header("UI Clips")]
     public AudioClip chatNotification;
@@ -27,6 +29,8 @@ public class AudioManager : MonoBehaviour
     private void Start()
     {
         PlayAmbient(computerHum);
+        PlayHallway(hallway);
+
     }
 
     public void PlayLightBreaker()
@@ -49,6 +53,12 @@ public class AudioManager : MonoBehaviour
         ambientSource.clip = clip;
         ambientSource.loop = true;
         ambientSource.Play();
+    }
+    public void PlayHallway(AudioClip clip)
+    {
+        ambientHallway.clip = clip;
+        ambientHallway.loop = true;
+        ambientHallway.Play();
     }
 
     public void PlaySFX(AudioClip clip)

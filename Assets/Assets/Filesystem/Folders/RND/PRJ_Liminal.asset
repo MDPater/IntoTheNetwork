@@ -15,8 +15,11 @@ MonoBehaviour:
   nodeName: prj_liminal
   id: prj_liminal
   isHidden: 0
-  isLocked: 1
+  isLocked: 0
+  isDecrypted: 0
   defaultHidden: 0
-  defaultLocked: 1
-  children: []
+  defaultLocked: 0
+  defaultDecrypted: 1
+  children:
+  - {fileID: 11400000, guid: e0c2ef531ff1b3f46aa9293340d86bd9, type: 2}
   parent: {fileID: 11400000, guid: 6af8b814e1d8796468b62026c6627415, type: 2}

@@ -49,7 +49,6 @@ public class TerminalInputHandler : MonoBehaviour
 
     private void OnSubmit(string text)
     {
-        Debug.Log("User entered: " + text);
 
         // Do your command handling here
         terminalInput.text = "";

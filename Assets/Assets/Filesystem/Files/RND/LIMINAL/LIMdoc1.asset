@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15310311c85b202499cbe5c539380959, type: 3}
+  m_Name: LIMdoc1
+  m_EditorClassIdentifier: Assembly-CSharp::FileNode
+  nodeName: retreat2_intake.doc
+  id: intake_log
+  isHidden: 0
+  isLocked: 1
+  isDecrypted: 0
+  defaultHidden: 0
+  defaultLocked: 1
+  defaultDecrypted: 0
+  fileType: 0
+  progressionFlag: END_ACT1
+  textContent: "Retreat-2 Intake Log\nProcessing Wing\n\nArrival Record \u2013 04.19.2087\n\nTransport
+    Unit: R2-Delta\n\nSubjects Received:\n\nLS-221\nLS-309\nLS-311\n\nCondition upon
+    arrival:\n\nLS-221 \u2013 restrained / agitated\nLS-309 \u2013 compliant\nLS-311
+    \u2013 unconscious\n\nInitial Processing Steps\n\n\u2022 neurological stabilization\n\u2022
+    synchronization exposure\n\u2022 extraction preparation\n\nStaff Notes\n\nSubject
+    LS-221 repeatedly requested clarification regarding relocation.\n\nStatement
+    recorded:\n\n\"Where are the others from the trial?\"\n\nResponse withheld.\n\n\nAll
+    Liminal Subjects are to remain in isolation containment.\n\nCommunication with
+    other personnel is prohibited."
+  audioClip: {fileID: 0}
+  image: {fileID: 0}

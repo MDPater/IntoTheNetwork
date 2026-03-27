@@ -1,0 +1,140 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15310311c85b202499cbe5c539380959, type: 3}
+  m_Name: HRemployeelist
+  m_EditorClassIdentifier: Assembly-CSharp::FileNode
+  nodeName: employees.doc
+  id: employees
+  isHidden: 0
+  isLocked: 0
+  defaultHidden: 0
+  defaultLocked: 1
+  fileType: 0
+  progressionFlag: 
+  textContent: 'NeuroDyne Internal Directory
+
+    Note: Only partial records available
+    on this terminal.
+
+
+    -----------------------------------------------------------
+
+    ID
+    #11208
+
+    Name: Marcus Halpern
+
+    Department: Executive Oversight
+
+    Status:
+    Active
+
+    -----------------------------------------------------------
+
+    ID
+    #51206
+
+    Name: Jian Li
+
+    Department: Systems Maintenance
+
+    Status: Active
+
+    -----------------------------------------------------------
+
+    ID
+    #59331
+
+    Name: Andrea Kovac
+
+    Department: Security Administration
+
+    Status:
+    Active
+
+    -----------------------------------------------------------
+
+    ID
+    #70416
+
+    Name: Daniel Ortega
+
+    Department: Systems Engineering
+
+    Status:
+    Active
+
+    -----------------------------------------------------------
+
+    ID
+    #82345
+
+    Name: Elena Markovic
+
+    Department: Neural Research Division
+
+    Status:
+    Active
+
+    -----------------------------------------------------------
+
+    ID
+    #90172
+
+    Name: Thomas Ionescu
+
+    Department: Bioinformatics
+
+    Status:
+    Active
+
+    -----------------------------------------------------------
+
+    ID
+    #34190
+
+    Name: Claire Duvall
+
+    Department: Behavioral Studies
+
+    Status:
+    Active
+
+    -----------------------------------------------------------
+
+    ID
+    #26719
+
+    Name: Samuel Richter
+
+    Department: Data Analysis Division
+
+    Status:
+    Active
+
+    -----------------------------------------------------------
+
+    ID
+    #64002
+
+    Name: Victor Alvarez
+
+    Department: Infrastructure Logistics
+
+    Status:
+    Active
+
+    -----------------------------------------------------------
+
+'
+  audioClip: {fileID: 0}
+  image: {fileID: 0}

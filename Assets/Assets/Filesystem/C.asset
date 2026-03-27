@@ -16,10 +16,12 @@ MonoBehaviour:
   id: c
   isHidden: 0
   isLocked: 0
+  defaultHidden: 0
+  defaultLocked: 0
   children:
   - {fileID: 11400000, guid: 5410fefc3f2231c488f804f7f040d1ce, type: 2}
   - {fileID: 11400000, guid: af655155e03ce474fbfe94c59ec63009, type: 2}
   - {fileID: 11400000, guid: 07370cbc25b9b1e4ea2a7470fa5619d6, type: 2}
-  - {fileID: 11400000, guid: 6af8b814e1d8796468b62026c6627415, type: 2}
   - {fileID: 11400000, guid: 0d09e7219af1f474ab66d7fcd12b4114, type: 2}
+  - {fileID: 11400000, guid: 6af8b814e1d8796468b62026c6627415, type: 2}
   parent: {fileID: 0}

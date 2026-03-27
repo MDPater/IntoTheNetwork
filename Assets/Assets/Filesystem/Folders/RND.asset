@@ -16,6 +16,9 @@ MonoBehaviour:
   id: rnd
   isHidden: 0
   isLocked: 0
+  defaultHidden: 0
+  defaultLocked: 0
   children:
   - {fileID: 11400000, guid: 50325c15f737b084984476fd10717291, type: 2}
+  - {fileID: 11400000, guid: fb85d5b0da4f5f7479153c288bc72827, type: 2}
   parent: {fileID: 11400000, guid: 90101f5dec873924e8392752961020c8, type: 2}

@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15310311c85b202499cbe5c539380959, type: 3}
+  m_Name: FINdistribution1
+  m_EditorClassIdentifier: Assembly-CSharp::FileNode
+  nodeName: distribution_metrics.doc
+  id: distribution_metrics
+  isHidden: 0
+  isLocked: 0
+  defaultHidden: 0
+  defaultLocked: 1
+  fileType: 0
+  progressionFlag: 
+  textContent: "NeuroDyne Finance \u2013 Distribution Analysis\n\nProgram: Urban
+    Nutritional Stabilization Initiative\n\nDistribution Partner: Pizza Nova\n\nMonthly
+    Delivery Metrics\n\nLower District Population Coverage: 61%\n\nEstimated Daily
+    Consumption Rate:\n1.8 meals per resident\n\nBehavioral Impact Metrics\n\nSince
+    the implementation of additive compound NX-47:\n\n\u2022 Civil unrest reports
+    decreased by 22%\n\u2022 Violent crime decreased by 18%\n\u2022 Emotional volatility
+    indicators reduced significantly\n\nFinancial Summary\n\nProgram cost per citizen:
+    0.42 credits/day\n\nComparative cost of traditional policing measures:\n2.91
+    credits/day\n\nConclusion\n\nThe Pizza Nova distribution network provides a cost-efficient
+    behavioral stabilization method for lower district populations.\n\nProgram expansion
+    recommended."
+  audioClip: {fileID: 0}
+  image: {fileID: 0}

@@ -16,8 +16,10 @@ MonoBehaviour:
   id: archive_1984
   isHidden: 0
   isLocked: 0
+  defaultHidden: 0
+  defaultLocked: 0
   children:
-  - {fileID: 11400000, guid: 20d3c4495311c694c9b0d7ff67071e2b, type: 2}
-  - {fileID: 11400000, guid: 7ed8cd81c03ade54288c007c0b6a7f97, type: 2}
-  - {fileID: 11400000, guid: 21c47835e44bb2441a369e381ef142c4, type: 2}
+  - {fileID: 11400000, guid: a54475919a1418e4a83046f4def87c0a, type: 2}
+  - {fileID: 11400000, guid: 35f3a34c758548740befbb8fe89416f8, type: 2}
+  - {fileID: 11400000, guid: 78bac9157a8c1ac42a2e669ace17ceef, type: 2}
   parent: {fileID: 11400000, guid: 90101f5dec873924e8392752961020c8, type: 2}

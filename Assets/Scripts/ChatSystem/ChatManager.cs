@@ -39,6 +39,5 @@ public class ChatManager : MonoBehaviour
         output.PrintLine("> " + sender + ": " + "\n");
         output.PrintLine(message);
         output.PrintLine("------------------------------");
-        Debug.Log(sender + ": " + message);
     }
 }

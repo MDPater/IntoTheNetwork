@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34280edef9e7b4444b1e6ac74ce20272, type: 3}
+  m_Name: Act1_DecryptCMD
+  m_EditorClassIdentifier: Assembly-CSharp::ChatEvent
+  eventID: Act1_DecryptCMD
+  messages:
+  - sender: Vector
+    message: 'Nice work.
+
+      Looks like the system granted you something new.
+
+
+      You
+      should be able to run the decrypt command now.'
+    delayAfterMessage: 5
+  - sender: ECHO
+    message: "Wait\u2026 yeah, I see it too. New executable in your command list.\n\nNeoDyne
+      must use it internally to read encrypted logs."
+    delayAfterMessage: 5
+  - sender: Tara
+    message: "Meaning whatever they didn\u2019t want people reading is probably locked
+      behind it."
+    delayAfterMessage: 5
+  - sender: Vector
+    message: "There\u2019s a directory called rnd/  in the filesystem.\n\nMost of
+      the files in there are encrypted\u2026 for obvious reasons."
+    delayAfterMessage: 5
+  - sender: ECHO
+    message: You already knew that folder was there?
+    delayAfterMessage: 5
+  - sender: Vector
+    message: 'Just something I noticed while mapping the system earlier.
+
+
+      Run
+      decrypt on anything inside rnd/.'
+    delayAfterMessage: 5
+  - sender: Tara
+    message: "If they encrypted an entire department\u2019s worth of files, it\u2019s
+      not going to be pretty."
+    delayAfterMessage: 0

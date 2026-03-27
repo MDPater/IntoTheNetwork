@@ -16,8 +16,11 @@ MonoBehaviour:
   id: legal
   isHidden: 0
   isLocked: 0
+  defaultHidden: 0
+  defaultLocked: 0
   children:
-  - {fileID: 11400000, guid: b2d941f33daa48b4bafc35b7b419b10d, type: 2}
-  - {fileID: 11400000, guid: faf97c46133e5ed4d8b551649285c719, type: 2}
-  - {fileID: 11400000, guid: e03b549d83c5ecd47ad2f7bbdc8e47d1, type: 2}
+  - {fileID: 11400000, guid: dc8df960395d7804fb3895dccf7f8bde, type: 2}
+  - {fileID: 11400000, guid: 4a7de5e6e3eab2c4e805a3f5e454df05, type: 2}
+  - {fileID: 11400000, guid: b39a367ab34392d49871a22ff853c416, type: 2}
+  - {fileID: 11400000, guid: 0251fe0e2c7d1cf4db66dd7138bf45a2, type: 2}
   parent: {fileID: 11400000, guid: 90101f5dec873924e8392752961020c8, type: 2}

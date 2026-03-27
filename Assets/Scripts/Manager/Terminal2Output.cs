@@ -7,6 +7,7 @@ public class Terminal2Output : MonoBehaviour
 {
     public TMP_Text outputText;
     public ScrollRect scrollRect;
+    public ScrollController controller;
 
     const int maxLines = 200;
     private StringBuilder terminalBuffer = new StringBuilder();
@@ -27,7 +28,11 @@ public class Terminal2Output : MonoBehaviour
 
         Canvas.ForceUpdateCanvases();
         LayoutRebuilder.ForceRebuildLayoutImmediate(scrollRect.content);
-        scrollRect.verticalNormalizedPosition = 0f;
+
+        if (controller.enabled == false)
+        {
+            scrollRect.verticalNormalizedPosition = 0f;
+        }
     }
 
     public void Clear()

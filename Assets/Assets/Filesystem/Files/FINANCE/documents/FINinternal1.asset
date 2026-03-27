@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15310311c85b202499cbe5c539380959, type: 3}
+  m_Name: FINinternal1
+  m_EditorClassIdentifier: Assembly-CSharp::FileNode
+  nodeName: internal_draft.doc
+  id: internal_draft
+  isHidden: 0
+  isLocked: 1
+  isDecrypted: 0
+  defaultHidden: 0
+  defaultLocked: 1
+  defaultDecrypted: 0
+  fileType: 0
+  progressionFlag: DecryptCMD
+  textContent: "CONFIDENTIAL DOCUMENT\nFinance Directorate \u2013 Restricted File\n\nProgram
+    Reference: Population Stabilization Initiative\n\nOperational Model\n\nNeuroDyne
+    maintains several front-facing commercial entities to distribute NX-series compounds
+    within the general population.\n\nPrimary distribution partner: Pizza Nova\n\nFood
+    products are used as the ideal vector due to:\n\n\u2022 high voluntary consumption\n\u2022
+    minimal regulatory scrutiny\n\u2022 routine household delivery\n\nObjective\n\nThe
+    additive compound NX-47 suppresses emotional spikes associated with:\n\n\u2022
+    anger\n\u2022 anxiety\n\u2022 political dissent\n\nLong-term exposure promotes
+    passive behavioral patterns in densely populated urban districts.\n\nRisk Assessment\n\nThe
+    compound remains undetectable through standard food inspection protocols.\n\nPublic
+    awareness probability: Extremely Low\n\nImplementation Status\n\nLower District
+    trial phase: successful\n\nCitywide deployment scheduled pending board approval.\n\nInternal
+    Reminder\n\nAll documents referencing NX-47 must remain within Level 4 corporate
+    clearance."
+  audioClip: {fileID: 0}
+  image: {fileID: 0}

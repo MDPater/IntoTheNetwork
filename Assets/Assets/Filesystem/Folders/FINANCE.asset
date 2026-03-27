@@ -16,5 +16,11 @@ MonoBehaviour:
   id: finance
   isHidden: 0
   isLocked: 0
-  children: []
+  defaultHidden: 0
+  defaultLocked: 0
+  children:
+  - {fileID: 11400000, guid: d603cb3e7b21d9846b3ecbc7ebe808d0, type: 2}
+  - {fileID: 11400000, guid: 8ec17598d2b494b47b7795892cea8bab, type: 2}
+  - {fileID: 11400000, guid: 231ae75a253700a4583792998bd7858f, type: 2}
+  - {fileID: 11400000, guid: e7295565a593a8341b4253fdc6e718aa, type: 2}
   parent: {fileID: 11400000, guid: 90101f5dec873924e8392752961020c8, type: 2}
